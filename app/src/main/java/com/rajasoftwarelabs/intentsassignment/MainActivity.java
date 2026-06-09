@@ -124,7 +124,7 @@ public class MainActivity extends AppCompatActivity {
     }
 
     private void fireExplicitIntent(@NonNull String name) {
-        // TODO (1): Create and fire an explicit intent to open NameActivity
+
         Intent intent = new Intent(MainActivity.this, NameActivity.class);
         intent.putExtra("USER_NAME", name);
         startActivity(intent);
@@ -140,7 +140,7 @@ public class MainActivity extends AppCompatActivity {
                 name
         );
 
-       
+
 
         Intent intent = new Intent(Intent.ACTION_SENDTO);
         intent.setData(Uri.parse("mailto:"));
