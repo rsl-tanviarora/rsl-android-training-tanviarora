@@ -124,7 +124,7 @@ public class MainActivity extends AppCompatActivity {
     }
 
     private void fireExplicitIntent(@NonNull String name) {
-       
+
         Intent intent = new Intent(MainActivity.this, NameActivity.class);
         intent.putExtra("USER_NAME", name);
         startActivity(intent);
